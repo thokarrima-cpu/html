@@ -1,0 +1,90 @@
+.Flex-container div {
+  height: 100px;
+  width: 100px;
+  border: solid;
+  background-color: none;
+}
+.Flex-container {
+  display: flex;
+  gap: 10px;
+  /*flex-wrap: wrap;*/
+
+  /*flex-wrap: reverse;*/
+  /*flex-flow: row-reverse wrap;*/
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+}
+.align div {
+  height: 100px;
+  width: 100px;
+  border: solid;
+  background-color: blue;
+}
+.align {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 200px;
+  border: solid;
+  padding: 10px;
+}
+.alignitem div {
+  height: 100px;
+  width: 100px;
+  border: solid;
+  background-color: burlywood;
+}
+.alignitem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 200px;
+  border: solid;
+  padding: 10px;
+}
+.Items div {
+  height: 100px;
+  width: 100px;
+  border: solid;
+  background-color: red;
+}
+.Items {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 200px;
+  border: solid;
+  padding: 10px;
+}
+.Stretch div {
+  width: 200px;
+  border: solid;
+  background-color: none;
+}
+.Stretch {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 200px;
+  border: solid;
+  padding: 10px;
+}
+.align-baseline {
+  align-items: baseline;
+  border: solid;
+}
+.align-baseline div {
+  border: none;
+  font-size: 40px;
+}
+.align-baseline div:first-child {
+  font-size: 90px;
+}

@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+}
+.container div {
+  height: 100px;
+  width: 100px;
+  background-color: rgb(133, 87, 87);
+}
+.container p {
+  color: rgb(233, 172, 98);
+}
+.container h3 {
+  color: pink;
+}
+h3 {
+  color: blue;
+}
+.flex-container {
+  display: flex;
+  gap: 10px;
+
+  flex-direction: column-reverse;
+}

@@ -1,0 +1,80 @@
+h1 {
+  text-align: center;
+  background-color: brown;
+  color: gold;
+}
+
+h2 {
+  text-align: center;
+  background-color: aquamarine;
+  color: blue;
+}
+.border {
+  height: 100px;
+  width: 100px;
+  border-style: solid;
+  border-color: green;
+}
+.border_width {
+  border-width: 1px;
+}
+.border-style {
+  border-style: dashed;
+}
+
+.border-color {
+  border-color: grey;
+}
+
+.border-radius {
+  border-radius: 5px;
+}
+.boxmodel {
+  /* box-sizing: border-box; */
+  height: 100px;
+  width: 100px;
+  /* border-width: 5px;
+  border-color: red;
+  border-style: solid; */
+  border: 12px dotted rgb(21, 82, 27);
+  padding: 10px 100px 10px 100px;
+  background-color: rgb(142, 94, 94);
+  margin: 8px;
+}
+
+P {
+  border: 20px;
+  border: solid;
+  border: dotted red;
+}
+
+.dotted {
+  border: 10px pink dotted;
+}
+
+.dashed {
+  border: 10px pink dashed;
+}
+
+.solid {
+  border: 10px pink solid;
+}
+
+.double {
+  border: 10px pink double;
+}
+
+.groove {
+  border: 10px pink groove;
+}
+
+.ridge {
+  border: 10px pink ridge;
+}
+.inset {
+  border: 10px pink inset;
+}
+
+.outset {
+  border: 10px pink outset;
+}

@@ -1,0 +1,40 @@
+div {
+  height: 100px;
+  width: 100px;
+  background-color: bisque;
+}
+.static {
+  position: static;
+  left: 100px;
+  right: 100px;
+  top: 100px;
+  bottom: 100px;
+  border: solid;
+}
+.relative {
+  position: relative;
+  left: 0px;
+  bottom: 105px;
+  right: 100px;
+  border: solid;
+}
+.parent {
+  height: 400px;
+  width: 400px;
+  overflow: auto;
+  position: relative;
+  border: solid;
+}
+.child {
+  position: absolute;
+  right: 200px;
+  bottom: 200px;
+  border: solid;
+}
+.fixed {
+  position: fixed;
+  
+  top: 200px;
+  right: 0;
+  border: solid;
+}

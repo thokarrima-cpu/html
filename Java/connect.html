@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8/>" />
+    <meta name="viewport" content="width=device-width, initia-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Connecting JS to HTML</h2>
+    <p id="text">This text will change.</p>
+    <p>Lets display time in our screen.</p>
+    <p id="time">Here</p>
+    <input
+      type="button"
+      value="hide text"
+      onclick="document.getElementById('text').style.visibility = 'hidden'"
+    />
+    <input
+      type="button"
+      value="visible text"
+      onclick="document.getElementById('text').style.visibility = 'visible'"
+    />
+    <p id="text">My text</p>
+    <button id="btn">+</button>
+    <p id="count">0</p>
+  </body>
+  <script src="connection.js"></script>
+</html>
